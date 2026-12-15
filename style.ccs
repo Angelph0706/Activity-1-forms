@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  max-width: 800px;
+  width: 100%;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  width: 340px;
+}
+
+h2 {
+  color: #1c1e21;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Login Form Styles */
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  color: #4b4f56;
+  margin-bottom: 6px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccd0d5;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #1877f2;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 20px;
+  color: #606770;
+}
+
+.options a {
+  color: #1877f2;
+  text-decoration: none;
+}
+
+.btn {
+  width: 100%;
+  padding: 11px;
+  background-color: #1877f2;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #166fe5;
+}
+
+/* Profile Card Styles */
+.profile-card {
+  text-align: center;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background-color: #1877f2;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+}
+
+.profile-card h2 {
+  margin-bottom: 4px;
+}
+
+.role {
+  color: #1877f2;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.bio {
+  font-size: 14px;
+  color: #606770;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #ebedf0;
+  border-bottom: 1px solid #ebedf0;
+  padding: 12px 0;
+  margin-bottom: 20px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 16px;
+  color: #1c1e21;
+}
+
+.stats span {
+  font-size: 12px;
+  color: #606770;
+}
+
+.outline-btn {
+  background-color: transparent;
+  color: #1877f2;
+  border: 2px solid #1877f2;
+}
+
+.outline-btn:hover {
+  background-color: #e7f3ff;
+}
