@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activity 1 - Forms & Cards</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <!-- Design 1: User Login -->
+    <section class="card login-card">
+      <h2>User Login</h2>
+      <form action="#" method="post">
+        <div class="input-group">
+          <label for="username">Username or Email</label>
+          <input type="text" id="username" name="username" placeholder="Enter your email" required />
+        </div>
+
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required />
+        </div>
+
+        <div class="options">
+          <label><input type="checkbox" /> Remember me</label>
+          <a href="#">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn">Log In</button>
+      </form>
+    </section>
+
+    <!-- Design 2: Profile Card -->
+    <section class="card profile-card">
+      <div class="avatar">JD</div>
+      <h2>Juan Dela Cruz</h2>
+      <p class="role">BSIT Student</p>
+      <p class="bio">Passionate about web design, front-end development, and clean user interfaces.</p>
+      
+      <div class="stats">
+        <div>
+          <strong>12</strong>
+          <span>Projects</span>
+        </div>
+        <div>
+          <strong>340</strong>
+          <span>Followers</span>
+        </div>
+      </div>
+
+      <button type="button" class="btn outline-btn">Follow</button>
+    </section>
+  </main>
+
+</body>
+</html>
